@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    padding: 20px;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+header, section, footer {
+    margin-bottom: 20px;
+}
+
+header{
+    background: black;
+    color: white;
+    padding: 10px;
+    border-radius: 24px;
+}
+
+section{
+    background: #eee;
+    color: black;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.skills-box{
+    display: flex;
+    height: 120px;
+    border: 1px solid black;
+    align-items: flex-end;
+    justify-content: space-evenly;
+    gap: 10px;
+    border-radius: 20px;
+}
+
+.skills-box div{
+    padding: 10px;
+    border-radius: 5px;
+    height: auto;
+}
+
+.skills-box.card:hover{
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    background: #eee;
+    padding: 15px 20px;
+    color: gray;
+}
+
+.menu{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.logo{
+    font-weight: bold;
+}
+
+.hero{
+    padding: 60px 20px;
+    background: #111827;
+    border-radius: 16px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1{
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p{
+    font-size: 16;
+    max-width: 500px;
+}
+
+.cards{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    padding: 20px;
+    border: 1px solid #ccc;
+    max-width: 300px;
+    background: #111827;
+    color: #e5e7eb;
+    border-radius: 10px;
+    transition: all 0.2s linear;
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+} 
+
+.card h2{
+    color: #ffffff;
+}
+
+.card p{
+    color: #cccccc;
+}
+
+.card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 0;
+}
+
+h1, h2, h3{
+    color: #f8fafc;
+}
+
+.contact{
+    border-radius: 18px;
+}
+
+.contact p{
+    color: black;
+}
+
+.projects{
+    border: 0;
+    position: relative;
+    z-index: 1;
+}
+
+p{
+    color: #cbd5e1;
+}
